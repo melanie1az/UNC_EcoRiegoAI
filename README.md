@@ -1,0 +1,45 @@
+EcoRiego AI
+
+Proyecto integrador grupal del curso de Sistemas Complejos (Universidad Nacional de Cajamarca), Laboratorio_02.
+
+EcoRiego AI es un sistema de riego para parcelas de agricultura familiar en Cajamarca. Un ESP32 en cada parcela mide humedad del suelo, temperatura, humedad relativa, luminosidad y caudal de riego, y decide cuánto regar con un modelo TinyML. Funciona sin internet: guarda los registros en un buffer y los envía al servidor cuando vuelve la red. El servidor guarda el histórico y alimenta un módulo de IA opcional que reentrena el modelo y avisa de heladas.
+
+Equipo
+
+Integrante	Rol
+Llanos Cerquin, Melanie Brizeth	Líder de sistemas y requisitos
+Arista Sánchez, Fanuel Benjamín	Hardware y borde (Edge)
+Gavidia Vargas, Islany Aracely	Redes, IoT y persistencia
+Olivares Solorzano, Yover Adan	Visualización, verificación e IA
+Estructura del repositorio
+
+docs/       informe técnico de la propuesta
+model/      modelo SysML v2 (ecoriego_arquitectura.sysml)
+firmware/   código del ESP32 y simulación en Wokwi
+cloud/      backend, base de datos y módulo de IA
+Modelo SysML v2
+
+El archivo model/ecoriego_arquitectura.sysml describe la arquitectura en 7 subsistemas, igual que en el informe:
+
+Adquisición de datos (FC-28, DHT22, LDR, YF-S201)
+Procesamiento local (ESP32 con TinyML)
+Comunicación (MQTT sobre Wi-Fi)
+Almacenamiento (backend en Python con PostgreSQL)
+Visualización (LCD en la parcela y dashboard web)
+Alertas y actuación (relé, baliza y buzzer)
+Analítica e IA (opcional, multiplicidad [0..1])
+Además tiene el subsistema de energía solar (panel y batería), que alimenta a S2, y los 8 requisitos funcionales y 6 no funcionales del informe.
+
+Para abrirlo:
+
+Instalar VS Code y la extensión Syside (con la licencia que entregó el docente).
+Abrir esta carpeta en VS Code y abrir model/ecoriego_arquitectura.sysml.
+Revisar la pestaña Problemas (Ctrl + Shift + M): no debe haber errores ni advertencias.
+Los diagramas están definidos como vistas (Vista_1_... hasta Vista_7_...) y se pueden abrir desde Syside.
+Estado
+
+ Informe técnico de la propuesta
+ Modelo estructural en SysML v2
+ Circuito en Wokwi y firmware del ESP32
+ Backend, base de datos y API REST
+ Módulo de IA (opcional)
