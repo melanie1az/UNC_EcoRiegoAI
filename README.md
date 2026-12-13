@@ -25,7 +25,11 @@ El sistema se modela como una unidad: solo lo que recibe, lo que entrega y para 
 
 ## 6. Stakeholders y necesidades
 
-Pendiente: se completa en el Hito 2.
+Seis stakeholders (ST-01 a ST-06) y once necesidades priorizadas (NE-01 a NE-11). El 
+usuario principal es el agricultor familiar.
+Matriz: [02_stakeholders_needs/C1_stakeholders_necesidades.md]
+(02_stakeholders_needs/C1_stakeholders_necesidades.md) · Vista: [08_exportaciones/VW
+C1_stakeholders_necesidades.png](08_exportaciones/VW-C1_stakeholders_necesidades.png)
 
 ## 7. Casos de uso
 
