@@ -1,7 +1,5 @@
 # Definición del sistema – EcoRiego AI
 
-Ficha de definición del Hito 1. Responsable: Llanos Cerquin, Melanie Brizeth (Líder de Sistemas y Requisitos). Revisión: Arista Sánchez, Fanuel Benjamín.
-
 ## 1. Descripción del sistema de interés
 
 EcoRiego AI es un sistema de riego inteligente para parcelas de agricultura familiar altoandina de Cajamarca. Observa la humedad del suelo, las condiciones del aire (temperatura, humedad relativa y radiación solar) y el caudal de la línea de riego; decide cuándo y cuánto regar; detiene el riego ante una condición de riesgo; avisa de las heladas en la parcela, y conserva un histórico verificable del riego aunque no haya conexión a internet ni red eléctrica.
