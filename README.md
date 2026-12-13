@@ -1,54 +1,68 @@
 # EcoRiego AI
 
-Proyecto integrador grupal del curso de Sistemas Complejos (Universidad Nacional de Cajamarca), Laboratorio_02.
+## 1. Información del proyecto
 
-EcoRiego AI es un sistema de riego para parcelas de agricultura familiar en Cajamarca. Un ESP32 en cada parcela mide humedad del suelo, temperatura, humedad relativa, luminosidad y caudal de riego, y decide cuánto regar con un modelo TinyML. Ante emergencias (suelo saturado, caudal nulo o helada) el ESP32 corta la bomba o activa la alarma en menos de 500 ms, sin depender del servidor. Funciona sin internet: guarda los registros en un buffer y los envía al servidor cuando vuelve la red. El servidor guarda el histórico y alimenta un módulo de IA opcional que reentrena el modelo y avisa de heladas.
+- Curso: UNC 11Q265 – Sistemas Complejos
+- Unidad: 1
+- Equipo: Llanos Cerquin, Melanie Brizeth · Arista Sánchez, Fanuel Benjamín · Gavidia Vargas, Islany Aracely · Olivares Solorzano, Yover Adan
+- Docente: Edwin Valencia Castillo
 
-## Equipo
+## 2. Descripción del sistema
 
-| Integrante | Rol |
-|---|---|
-| Llanos Cerquin, Melanie Brizeth | Líder de Sistemas y Requisitos |
-| Arista Sánchez, Fanuel Benjamín | Especialista en Hardware y Borde (Edge) |
-| Gavidia Vargas, Islany Aracely | Especialista en Redes, IoT y Persistencia |
-| Olivares Solorzano, Yover Adan | Especialista en Visualización, Verificación e IA |
+EcoRiego AI es un sistema de riego inteligente para parcelas de agricultura familiar altoandina de Cajamarca. Observa la humedad del suelo, el clima y el caudal de riego; decide cuándo y cuánto regar; detiene el riego ante una condición de riesgo; avisa de las heladas, y conserva un histórico verificable aunque no haya internet ni red eléctrica. Ficha completa: [01_documentacion/definicion_del_sistema.md](01_documentacion/definicion_del_sistema.md).
 
-## Estructura del repositorio
+## 3. Problema que aborda
 
-```
-docs/       informe técnico de la propuesta (Informe_EcoRiego_AI.pdf y .docx)
-model/      modelo SysML v2 (ecoriego_arquitectura.sysml)
-firmware/   código del ESP32 y simulación en Wokwi
-cloud/      backend, base de datos y módulo de IA
-```
+El riego en la agricultura familiar altoandina es manual o por temporizador: desperdicia agua cuando el suelo no la necesita y deja al cultivo con déficit cuando la necesita. Nadie detiene la bomba si el suelo se satura o falta agua en la línea, el agricultor no recibe aviso de heladas y las parcelas no tienen conectividad estable ni red eléctrica.
 
-Informe técnico: [docs/Informe_EcoRiego_AI.pdf](docs/Informe_EcoRiego_AI.pdf)
+## 4. Objetivo del sistema
 
-## Modelo SysML v2
+Mantener la parcela regada según lo que el suelo y el cultivo necesitan, proteger el cultivo y la bomba ante condiciones de riesgo y heladas, y entregar información confiable del riego a sus stakeholders, aun sin conexión a internet.
 
-El archivo `model/ecoriego_arquitectura.sysml` describe la arquitectura en 7 subsistemas, igual que en el informe:
+## 5. Alcance: Caja Negra
 
-1. Adquisición de datos (FC-28, DHT22, LDR, YF-S201)
-2. Procesamiento local (ESP32 con TinyML)
-3. Comunicación (MQTT sobre Wi-Fi)
-4. Almacenamiento (backend en Python con PostgreSQL)
-5. Visualización (LCD en la parcela y dashboard web)
-6. Alertas y actuación (relé, baliza y buzzer)
-7. Analítica e IA (opcional, multiplicidad [0..1])
+El sistema se modela como una unidad: solo lo que recibe, lo que entrega y para quién. No se incluyen sensores, microcontroladores, protocolos, servidores, bases de datos, algoritmos ni código; eso corresponde a la etapa de Caja Blanca.
 
-Además tiene el subsistema de energía solar (panel y batería), que alimenta a S2, y los 8 requisitos funcionales y 6 no funcionales del informe.
+## 6. Stakeholders y necesidades
 
-Para abrirlo:
+Pendiente: se completa en el Hito 2.
 
-1. Instalar VS Code y la extensión Syside (con la licencia que entregó el docente).
-2. Abrir esta carpeta en VS Code y abrir `model/ecoriego_arquitectura.sysml`.
-3. Revisar la pestaña Problemas (Ctrl + Shift + M): no debe haber errores ni advertencias.
-4. Los diagramas están definidos como vistas (`Vista_1_...` hasta `Vista_7_...`) y se pueden abrir desde Syside.
+## 7. Casos de uso
 
-## Estado
+Pendiente: se completa en el Hito 2.
 
-- [x] Informe técnico de la propuesta
-- [x] Modelo estructural en SysML v2
-- [ ] Circuito en Wokwi y firmware del ESP32
-- [ ] Backend, base de datos y API REST
-- [ ] Módulo de IA (opcional)
+## 8. Contexto del sistema
+
+Pendiente: se completa en el Hito 2.
+
+## 9. Measures of Effectiveness (MoE)
+
+Pendiente: se completa en el Hito 3.
+
+## 10. Trazabilidad
+
+Pendiente: se completa en el Hito 3.
+
+## 11. Modelos SysML
+
+- Archivos fuente: carpeta `07_sysml/`
+- Herramienta utilizada: Visual Studio Code con la extensión Syside
+- Versión de SysML: SysML v2
+- Instrucciones para abrir el proyecto: pendiente, se completa en el Hito 3.
+
+## 12. Integrantes y responsabilidades
+
+| Integrante | Rol | Responsabilidad principal |
+|---|---|---|
+| Llanos Cerquin, Melanie Brizeth | Líder de Sistemas y Requisitos | Definición del sistema y C1 |
+| Gavidia Vargas, Islany Aracely | Redes, IoT y Persistencia | C2 Casos de uso |
+| Arista Sánchez, Fanuel Benjamín | Hardware y Borde | C3 Contexto del sistema |
+| Olivares Solorzano, Yover Adan | Visualización, Verificación e IA | C4 MoE y trazabilidad |
+
+## 13. Historial de versiones
+
+Pendiente: se completa en el Hito 3.
+
+## 14. Referencias
+
+Pendiente: se completa en el Hito 3 (formato IEEE).
