@@ -25,11 +25,8 @@ El sistema se modela como una unidad: solo lo que recibe, lo que entrega y para 
 
 ## 6. Stakeholders y necesidades
 
-Seis stakeholders (ST-01 a ST-06) y once necesidades priorizadas (NE-01 a NE-11). El 
-usuario principal es el agricultor familiar.
-Matriz: [02_stakeholders_needs/C1_stakeholders_necesidades.md]
-(02_stakeholders_needs/C1_stakeholders_necesidades.md) · Vista: [08_exportaciones/VW
-C1_stakeholders_necesidades.png](08_exportaciones/VW-C1_stakeholders_necesidades.png)
+Seis stakeholders (ST-01 a ST-06) y once necesidades priorizadas (NE-01 a NE-11). El usuario principal es el agricultor familiar.
+Matriz: [02_stakeholders_needs/C1_stakeholders_necesidades.md](02_stakeholders_needs/C1_stakeholders_necesidades.md) · Vista: [08_exportaciones/VW-C1_stakeholders_necesidades.png](08_exportaciones/VW-C1_stakeholders_necesidades.png)
 
 ## 7. Casos de uso
 
@@ -37,11 +34,8 @@ Pendiente: se completa en el Hito 2.
 
 ## 8. Contexto del sistema
 
-El SoI aparece como una sola entidad con 11 puertos lógicos y 20 flujos de
-información, materia o energía (FL-01 a FL-20) con el entorno físico, los sistemas
-externos y los actores.
-Contexto: [04_system_context/C3_contexto_sistema.md]
-(04_system_context/C3_contexto_sistema.md) · Vista: Pendiente de exportación (`08_exportaciones/VW-C3_contexto.png`)
+El SoI aparece como una sola entidad con 11 puertos lógicos y 20 flujos de información, materia o energía (FL-01 a FL-20) con el entorno físico, los sistemas externos y los actores.
+Contexto: [04_system_context/C3_contexto_sistema.md](04_system_context/C3_contexto_sistema.md) · Vista: Pendiente de exportación (`08_exportaciones/VW-C3_contexto.png`)
 
 ## 9. Measures of Effectiveness (MoE)
 
