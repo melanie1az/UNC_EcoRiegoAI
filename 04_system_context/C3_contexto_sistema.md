@@ -1,8 +1,5 @@
 # C3 – System Context: contexto del sistema
 
-Responsable: Arista Sánchez, Fanuel Benjamín. Revisión: Gavidia Vargas, Islany Aracely.
-Modelo SysML: `07_sysml/04_ContextoSistema.sysml`, parte `contextoEcoRiego` y vista `VW-C3` (diagrama de interconexión).
-
 ## 1. Límite del sistema
 
 EcoRiego AI se representa como una sola entidad delimitada (`ecoRiego : EcoRiegoAI`). Todo lo que necesita para observar, decidir, avisar, ordenar la marcha o parada de la bomba y conservar el histórico queda dentro de la frontera, sin descomponerlo. La frontera se define por lo que la atraviesa: 20 flujos de información, materia o energía (FL-01 a FL-20) que pasan por 11 puertos lógicos del SoI.
