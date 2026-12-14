@@ -5,6 +5,7 @@
 - Curso: UNC 11Q265 – Sistemas Complejos
 - Unidad: 1
 - Equipo: Llanos Cerquin, Melanie Brizeth · Arista Sánchez, Fanuel Benjamín · Gavidia Vargas, Islany Aracely · Olivares Solorzano, Yover Adan
+- Semestre: 2026-II
 - Docente: Edwin Valencia Castillo
 
 ## 2. Descripción del sistema
@@ -44,28 +45,62 @@ Matriz: [05_moe/C4_medidas_efectividad.md](05_moe/C4_medidas_efectividad.md) · 
 
 ## 10. Trazabilidad
 
-Pendiente: se completa en el Hito 3.
+Matriz stakeholder, necesidad, caso de uso, interacción externa y MoE, con la justificación de cada relación, los elementos sin correspondencia y las verificaciones de consistencia: [06_trazabilidad/matriz_trazabilidad.md](06_trazabilidad/matriz_trazabilidad.md).
 
 ## 11. Modelos SysML
 
-- Archivos fuente: carpeta `07_sysml/`
-- Herramienta utilizada: Visual Studio Code con la extensión Syside
-- Versión de SysML: SysML v2
-- Instrucciones para abrir el proyecto: pendiente, se completa en el Hito 3.
+- Archivos fuente (carpeta `07_sysml/`):
+
+  | Archivo | Paquete | Contenido | Vista |
+  |---|---|---|---|
+  | `01_SistemaDeInteres.sysml` | `EcoRiego_SistemaDeInteres` | SoI y entidades externas | — |
+  | `02_StakeholdersNecesidades.sysml` | `EcoRiego_StakeholdersNecesidades` | C1 | `VW-C1` |
+  | `03_CasosDeUso.sysml` | `EcoRiego_CasosDeUso` | C2 | `VW-C2` |
+  | `04_ContextoSistema.sysml` | `EcoRiego_ContextoSistema` | C3 | `VW-C3` |
+  | `05_MedidasEfectividad.sysml` | `EcoRiego_MedidasEfectividad` | C4 | `VW-C4` |
+  | `06_Trazabilidad.sysml` | `EcoRiego_Trazabilidad` | Dependencias entre C1, C2, C3 y C4 | — |
+
+- Herramienta utilizada: Visual Studio Code con la extensión Syside (Sensmetry).
+- Versión de SysML: OMG SysML v2 (notación textual).
+- Instrucciones para abrir el proyecto:
+  1. Instalar Visual Studio Code y la extensión Syside, y activar la licencia.
+  2. Clonar el repositorio y abrir la carpeta `UNC_EcoRiegoAI` en VS Code (Archivo, Abrir carpeta). Syside carga juntos los seis archivos de `07_sysml/`, que se importan entre sí.
+  3. Revisar el panel Problemas (Ctrl + Shift + M): no debe haber errores.
+  4. Abrir una vista (`VW-C1` a `VW-C4`) con el comando de Syside para ver diagramas. Las imágenes de `08_exportaciones/` se exportan desde esas vistas.
 
 ## 12. Integrantes y responsabilidades
 
-| Integrante | Rol | Responsabilidad principal |
-|---|---|---|
-| Llanos Cerquin, Melanie Brizeth | Líder de Sistemas y Requisitos | Definición del sistema y C1 |
-| Gavidia Vargas, Islany Aracely | Redes, IoT y Persistencia | C2 Casos de uso |
-| Arista Sánchez, Fanuel Benjamín | Hardware y Borde | C3 Contexto del sistema |
-| Olivares Solorzano, Yover Adan | Visualización, Verificación e IA | C4 MoE y trazabilidad |
+| Integrante | Rol | Responsabilidad principal | Revisión asignada |
+|---|---|---|---|
+| Llanos Cerquin, Melanie Brizeth | Líder de Sistemas y Requisitos | Repositorio, definición del sistema, C1 Stakeholders y necesidades, acta 01 | C2 Casos de uso y trazabilidad |
+| Gavidia Vargas, Islany Aracely | Redes, IoT y Persistencia | Etiquetas e Issues, C2 Casos de uso | C3 Contexto |
+| Arista Sánchez, Fanuel Benjamín | Hardware y Borde | C3 Contexto del sistema, versiones v0.1 y v0.2 | Definición del sistema y C4 MoE |
+| Olivares Solorzano, Yover Adan | Visualización, Verificación e IA | C4 MoE, trazabilidad, integración del README y versión v1.0 | C1 Stakeholders |
+
+Todos participaron en la definición del sistema y en la revisión final del modelo completo. Bitácoras: [10_contribuciones_individuales/](10_contribuciones_individuales/).
 
 ## 13. Historial de versiones
 
-Pendiente: se completa en el Hito 3.
+| Versión | Hito | Contenido |
+|---|---|---|
+| v0.1 | Hito 1 – Definición del sistema | Estructura del repositorio, definición del sistema y SoI en SysML |
+| v0.2 | Hito 2 – Modelado conceptual | C1, C2 y C3 con sus modelos SysML |
+| v1.0 | Hito 3 – Integración y validación | C4, trazabilidad, revisión cruzada y versión final (se publica al integrar todos los Pull Requests) |
+
+Cada versión es una etiqueta (tag) del repositorio; el detalle de los cambios está en el historial de commits y en los Pull Requests.
 
 ## 14. Referencias
 
-Pendiente: se completa en el Hito 3 (formato IEEE).
+[1] F. B. Arista Sánchez, M. A. Castrejón Bringas, Y. A. Olivares Solorzano y J. D. Rojas Ruitón, «EcoRiego AI: Sistema de riego autónomo offline con TinyML para agricultura sostenible», artículo del curso Tópicos Especiales en Sistemas Inteligentes, Universidad Nacional de Cajamarca, Cajamarca, Perú, 2026.
+
+[2] M. B. Llanos Cerquin, F. B. Arista Sánchez, I. A. Gavidia Vargas y Y. A. Olivares Solorzano, «Laboratorio 02: Proyecto integrador grupal EcoRiego AI», informe técnico, Sistemas Complejos, Universidad Nacional de Cajamarca, Cajamarca, Perú, 2026.
+
+[3] R. G. Allen, L. S. Pereira, D. Raes y M. Smith, *Crop Evapotranspiration: Guidelines for Computing Crop Water Requirements*, FAO Irrigation and Drainage Paper 56. Roma, Italia: FAO, 1998.
+
+[4] Congreso de la República del Perú, «Ley N.° 29338, Ley de Recursos Hídricos», *Diario Oficial El Peruano*, Lima, Perú, 2009.
+
+[5] A. Aleksandravičienė y A. Morkevičius, *MagicGrid Book of Knowledge: A Practical Guide to Systems Modeling Using MagicGrid from No Magic, Inc.* Kaunas, Lituania: Vitae Litera, 2018.
+
+[6] Object Management Group, *OMG Systems Modeling Language (SysML), Version 2.0*. Milford, MA, EE. UU.: OMG, 2025.
+
+[7] E. Valencia Castillo, «Guía de trabajo y entrega de proyecto de primera unidad: Modelado conceptual de un sistema complejo mediante MagicGrid: Perspectiva de Caja Negra», Sistemas Complejos, Universidad Nacional de Cajamarca, Cajamarca, Perú, 2025.
