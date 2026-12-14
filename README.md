@@ -37,7 +37,11 @@ Pendiente: se completa en el Hito 2.
 
 ## 8. Contexto del sistema
 
-Pendiente: se completa en el Hito 2.
+El SoI aparece como una sola entidad con 11 puertos lógicos y 20 flujos de
+información, materia o energía (FL-01 a FL-20) con el entorno físico, los sistemas
+externos y los actores.
+Contexto: [04_system_context/C3_contexto_sistema.md]
+(04_system_context/C3_contexto_sistema.md) · Vista: Pendiente de exportación (`08_exportaciones/VW-C3_contexto.png`)
 
 ## 9. Measures of Effectiveness (MoE)
 
