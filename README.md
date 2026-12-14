@@ -45,7 +45,8 @@ Contexto: [04_system_context/C3_contexto_sistema.md]
 
 ## 9. Measures of Effectiveness (MoE)
 
-Pendiente: se completa en el Hito 3.
+Doce medidas de efectividad (MOE-01 a MOE-12) con unidad, criterio objetivo, método de medición y justificación. Todas se miden desde fuera del sistema y se relacionan con una necesidad de C1.
+Matriz: [05_moe/C4_medidas_efectividad.md](05_moe/C4_medidas_efectividad.md) · Vista: pendiente de exportación desde Syside (`08_exportaciones/VW-C4_medidas_efectividad.png`)
 
 ## 10. Trazabilidad
 
