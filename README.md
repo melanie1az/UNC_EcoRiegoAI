@@ -30,8 +30,14 @@ Seis stakeholders (ST-01 a ST-06) y once necesidades priorizadas (NE-01 a NE-11)
 Matriz: [02_stakeholders_needs/C1_stakeholders_necesidades.md](02_stakeholders_needs/C1_stakeholders_necesidades.md) · Vista: [08_exportaciones/VW-C1_stakeholders_necesidades.png](08_exportaciones/VW-C1_stakeholders_necesidades.png)
 
 ## 7. Casos de uso
-
-Pendiente: se completa en el Hito 2.
+Nueve casos de uso (UC-01 a UC-09), cada uno con su objetivo, actores, precondiciones, 
+flujo principal, flujos alternativos, postcondiciones y la necesidad que satisface. 
+UC-09 es de fase futura.
+Catálogo: [03_use_cases/C2_catalogo_casos_uso.md]
+(03_use_cases/C2_catalogo_casos_uso.md) · Escenarios: 
+[03_use_cases/C2_especificaciones_casos_uso.md]
+(03_use_cases/C2_especificaciones_casos_uso.md) · Vista: [08_exportaciones/VW
+C2_casos_uso.png](08_exportaciones/VW-C2_casos_uso.png)
 
 ## 8. Contexto del sistema
 

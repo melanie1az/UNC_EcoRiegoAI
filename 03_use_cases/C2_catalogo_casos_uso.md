@@ -1,6 +1,6 @@
 # C2 – Use Cases: catálogo de casos de uso
 
-Responsable: Gavidia Vargas, Islany Aracely. Revisión: Llanos Cerquin, Melanie Brizeth.
+Responsable: Gavidia Vargas, Islany Aracely. 
 Modelo SysML: `07_sysml/03_CasosDeUso.sysml` (vista `VW-C2`). Escenarios: `C2_especificaciones_casos_uso.md`.
 
 ## 1. Actores y sus objetivos
