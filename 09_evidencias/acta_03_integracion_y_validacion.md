@@ -1,7 +1,7 @@
 # Acta 03 – Integración y validación (Hito 3)
 
 - Redacta: Arista Sánchez, Fanuel Benjamín
-- Fecha: FECHA_DE_LA_REUNION
+- Fecha: 2026-12-15
 - Asistentes: Llanos Cerquin, Arista Sánchez, Gavidia Vargas, Olivares Solorzano
 
 ## Agenda
