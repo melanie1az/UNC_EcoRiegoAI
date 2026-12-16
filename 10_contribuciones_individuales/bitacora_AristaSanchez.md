@@ -15,3 +15,4 @@ Registro de cada actividad que realicé en el proyecto, con su fecha y su eviden
 | 2026-12-14 | Creación y publicación de la etiqueta y release de cierre del Hito 2. | Tag y Release `v0.2` en `main`. |
 | 2026-12-14 | Redacción del borrador del Acta 03 de cierre y registro cronológico en bitácora (Hito 3). | Rama `docs/cierre-hito-3` (`acta_03.md` y `bitacora.md`). |
 | 2026-12-15 | Revisión técnica de C4 (MoE) en el Pull Request #12 de Yover Olivares, cierre de Acta 03 y actualización de bitácora final. | Comentario de revisión en PR #12 (`05_moe/C4_medidas_efectividad.md`) y PR de cierre Hito 3. |
+| 2026-12-16 | Carga de la vista gráfica exportada `VW-C3_contexto.png`, actualización de enlace en sección 8 del `README.md` y cierre de `acta_03.md`. | Commits en rama `docs/vista-vw-c3` (`08_exportaciones/VW-C3_contexto.png`, `README.md`) y Pull Request #21 hacia `main`. |
