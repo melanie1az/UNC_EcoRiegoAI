@@ -33,11 +33,9 @@ Matriz: [02_stakeholders_needs/C1_stakeholders_necesidades.md](02_stakeholders_n
 Nueve casos de uso (UC-01 a UC-09), cada uno con su objetivo, actores, precondiciones, 
 flujo principal, flujos alternativos, postcondiciones y la necesidad que satisface. 
 UC-09 es de fase futura.
-Catálogo: [03_use_cases/C2_catalogo_casos_uso.md]
-(03_use_cases/C2_catalogo_casos_uso.md) · Escenarios: 
-[03_use_cases/C2_especificaciones_casos_uso.md]
-(03_use_cases/C2_especificaciones_casos_uso.md) · Vista: [08_exportaciones/VW
-C2_casos_uso.png](08_exportaciones/VW-C2_casos_uso.png)
+· Catálogo: [03_use_cases/C2_catalogo_casos_uso.md](03_use_cases/C2_catalogo_casos_uso.md) 
+· Escenarios: [03_use_cases/C2_especificaciones_casos_uso.md](03_use_cases/C2_especificaciones_casos_uso.md) 
+· Vista: [08_exportaciones/VW-C2_casos_uso.png](08_exportaciones/VW-C2_casos_uso.png)
 
 ## 8. Contexto del sistema
 
