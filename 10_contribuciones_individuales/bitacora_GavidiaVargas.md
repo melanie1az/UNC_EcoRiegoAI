@@ -29,8 +29,6 @@ la sustentación en el repositorio |https://github.com/melanie1az/UNC_EcoRiegoAI
 |13/12/2026|Especifiqué escenarios de los casos de uso UC-01 a UC-09|https://github.com/melanie1az/UNC_EcoRiegoAI/pull/10/changes/5d33cb367cc4b1aa2ff86d47142646568b12f31c , https://github.com/melanie1az/UNC_EcoRiegoAI/pull/10|
 |13/12/2026|Modelé casos de uso con sujeto, actores y objetivo|https://github.com/melanie1az/UNC_EcoRiegoAI/pull/10/changes/55c68af70b033226b2a40fb7e03cdf0980d7bc1d . https://github.com/melanie1az/UNC_EcoRiegoAI/pull/10|
 
-|13/12/2026|Modelé casos de uso con sujeto, actores y objetivo|https://github.com/melanie1az/UNC_EcoRiegoAI/pull/10/changes/55c68af70b033226b2a40fb7e03cdf0980d7bc1d . https://github.com/melanie1az/UNC_EcoRiegoAI/pull/10|
-
 |13/12/2026|Completé la sección 7 del README con casos de uso (UC-01 a UC-09), su objetivo, actores, precondiciones, 
 flujo principal, flujos alternativos, postcondiciones y la necesidad que satisface|https://github.com/melanie1az/UNC_EcoRiegoAI/commit/1a691f8|
 | 14/12/2026 | Revisé el Pull Request de C3 Contexto (Arista) y dejé mis comentarios. | https://github.com/melanie1az/UNC_EcoRiegoAI/pull/11 |
