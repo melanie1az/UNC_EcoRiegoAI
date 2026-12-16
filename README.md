@@ -47,11 +47,11 @@ Contexto: [04_system_context/C3_contexto_sistema.md](04_system_context/C3_contex
 ## 9. Measures of Effectiveness (MoE)
 
 Doce medidas de efectividad (MOE-01 a MOE-12) con unidad, criterio objetivo, método de medición y justificación. Todas se miden desde fuera del sistema y se relacionan con una necesidad de C1.
-Matriz: [05_moe/C4_medidas_efectividad.md](05_moe/C4_medidas_efectividad.md) · Vista: pendiente de exportación desde Syside (`08_exportaciones/VW-C4_medidas_efectividad.png`)
+Matriz: [05_moe/C4_medidas_efectividad.md](05_moe/C4_medidas_efectividad.md) · Vista: [08_exportaciones/VW-C4_medidas_efectividad.png](08_exportaciones/VW-C4_medidas_efectividad.png)
 
 ## 10. Trazabilidad
 
-Matriz stakeholder, necesidad, caso de uso, interacción externa y MoE, con la justificación de cada relación, los elementos sin correspondencia y las verificaciones de consistencia: [06_trazabilidad/matriz_trazabilidad.md](06_trazabilidad/matriz_trazabilidad.md).
+Matriz stakeholder, necesidad, caso de uso, interacción externa y MoE, con la justificación de cada relación, los elementos sin correspondencia y las verificaciones de consistencia: [06_trazabilidad/matriz_trazabilidad.md](06_trazabilidad/matriz_trazabilidad.md) · Vista: [08_exportaciones/VW-TR_trazabilidad.png](08_exportaciones/VW-TR_trazabilidad.png)
 
 ## 11. Modelos SysML
 
@@ -64,15 +64,16 @@ Matriz stakeholder, necesidad, caso de uso, interacción externa y MoE, con la j
   | `03_CasosDeUso.sysml` | `EcoRiego_CasosDeUso` | C2 | `VW-C2` |
   | `04_ContextoSistema.sysml` | `EcoRiego_ContextoSistema` | C3 | `VW-C3` |
   | `05_MedidasEfectividad.sysml` | `EcoRiego_MedidasEfectividad` | C4 | `VW-C4` |
-  | `06_Trazabilidad.sysml` | `EcoRiego_Trazabilidad` | Dependencias entre C1, C2, C3 y C4 | — |
+  | `06_Trazabilidad.sysml` | `EcoRiego_Trazabilidad` | Dependencias entre C1, C2, C3 y C4 | `VW-TR` |
 
-- Herramienta utilizada: Visual Studio Code con la extensión Syside (Sensmetry).
+- Herramienta utilizada: Visual Studio Code con la extensión Syside (Sensmetry) para escribir el modelo. Como la licencia de Syside quedó suspendida y no permite exportar diagramas, las imágenes de `08_exportaciones/` se dibujan con Graphviz mediante `08_exportaciones/generar_vistas.py`, que lee los archivos de `07_sysml/` y muestra solo lo que expone cada vista.
 - Versión de SysML: OMG SysML v2 (notación textual).
 - Instrucciones para abrir el proyecto:
   1. Instalar Visual Studio Code y la extensión Syside, y activar la licencia.
   2. Clonar el repositorio y abrir la carpeta `UNC_EcoRiegoAI` en VS Code (Archivo, Abrir carpeta). Syside carga juntos los seis archivos de `07_sysml/`, que se importan entre sí.
   3. Revisar el panel Problemas (Ctrl + Shift + M): no debe haber errores.
-  4. Abrir una vista (`VW-C1` a `VW-C4`) con el comando de Syside para ver diagramas. Las imágenes de `08_exportaciones/` se exportan desde esas vistas.
+  4. Abrir una vista (`VW-C1` a `VW-C4` y `VW-TR`) con el comando de Syside para ver diagramas.
+  5. Para volver a dibujar las imágenes de `08_exportaciones/` sin Syside, ejecutar desde la raíz del repositorio `python3 08_exportaciones/generar_vistas.py` (requiere Python 3 y Graphviz).
 
 ## 12. Integrantes y responsabilidades
 
