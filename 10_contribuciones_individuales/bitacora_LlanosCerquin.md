@@ -19,7 +19,6 @@ Registro de cada actividad que realicé en el proyecto, con su fecha y su eviden
 | 13/12/2026 | Incorporé los stakeholders y necesidades (matriz C1). | https://github.com/melanie1az/UNC_EcoRiegoAI/commit/841d564cafe2a5090f5840ea3d778972fb37317a |
 | 13/12/2026 | Modelé en SysML los stakeholders y necesidades con su prioridad. | https://github.com/melanie1az/UNC_EcoRiegoAI/commit/6eebe8599f2edf671bc2a86b255e605d1e63dd9c |
 | 13/12/2026 | Completé la sección 6 del README (stakeholders y necesidades). | https://github.com/melanie1az/UNC_EcoRiegoAI/commit/6c2aca8e1d2116f613020af67dba2728d66ac333 |
-| 13/12/2026 | Abrí el Pull Request #2 de C1 y lo integré a main. | https://github.com/melanie1az/UNC_EcoRiegoAI/pull/2 |
 | 14/12/2026 | Revisé el Pull Request de C2 Casos de uso (Gavidia) y dejé mis comentarios. | https://github.com/melanie1az/UNC_EcoRiegoAI/pull/10 |
 | 14/12/2026 | Revisé el Pull Request de la matriz de trazabilidad (Olivares) y dejé mis comentarios. | https://github.com/melanie1az/UNC_EcoRiegoAI/pull/13 |
 
