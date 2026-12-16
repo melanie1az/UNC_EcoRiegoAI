@@ -69,4 +69,14 @@ package EcoRiego_Trazabilidad {
     dependency <'TR-MOE10'> from MOE10_ExactitudConsumo to NE09_ConocerConsumoAgua, NE10_RegistrosVerificables;
     dependency <'TR-MOE11'> from MOE11_CompletitudHistoricos to NE11_HistoricosParaMejora;
     dependency <'TR-MOE12'> from MOE12_CostoPorParcela to NE06_CostoAsequible;
+
+    // =========================================================================
+    // Vista de trazabilidad
+    // =========================================================================
+    view <'VW-TR'> vistaTrazabilidad {
+        doc /* Trazabilidad: flujos de contexto a casos de uso (TR-FL), casos de
+               uso a necesidades (TR-UC) y MoE a necesidades (TR-MOE). */
+        expose EcoRiego_Trazabilidad::*;
+        render Views::asTreeDiagram;
+    }
 }
